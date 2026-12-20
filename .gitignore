@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+backgrounds/
+extract_log.txt
+dist/
